@@ -1,17 +1,22 @@
-# tugaspaamodul6
+Penjelasan Tugas
 
-A new Flutter project.
+SS an scree 
+1. Login user <img width="267" height="592" alt="image" src="https://github.com/user-attachments/assets/ca0d157d-1c4b-4b3d-a104-6244c5e60446" />
+2. Login Admin 
+3. Register <img width="257" height="626" alt="image" src="https://github.com/user-attachments/assets/2794ff4d-8e51-4df7-bc90-f973ba9ec31f" />
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+4. sisi user
+ - halaman Dashboard <img width="262" height="597" alt="image" src="https://github.com/user-attachments/assets/c1322509-85df-481f-8837-755f3b615475" />
+ - Halaman detail kendaraan
+ - Halaman Booking Kendaraan
+ - Halaman Pilih Pembayaran
+ - Halaman isi detail pembayaran
+ - halaman riwayat pesanan
+5. sisi admin
+ - Halaman Dashboard
+ - d
+ - d
+ - d
+ - 
+     
